@@ -44,7 +44,7 @@ function bundle(){
 
 ```
 
-bundle()을 호출하여 최소 실행시 ./client/src/test-react-bootstrop.js 파일을 빌드하여 ./client/dist/test-react-bootstrap.js 파일을 생성한다. 실제 html 파일에서는 ./client/src/dist/test-react-bootstrap.js 파일을 사용하게 된다.
+bundle()을 호출하여 최초 실행 시 ./client/src/test-react-bootstrop.js 파일을 빌드하여 ./client/dist/test-react-bootstrap.js 파일을 생성한다. 실제 html 파일에서는 ./client/src/dist/test-react-bootstrap.js 파일을 사용하게 된다.
 
 browserify에서 파일을 모니터링하고 있다가 "update" 이벤트가 발생하면 다시 bundle()을 호출하여 빌드 후 다시 파일을 갱신하게 된다.
 
