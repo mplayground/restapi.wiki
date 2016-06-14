@@ -43,7 +43,8 @@ module.exports = {
 ```
 
 * entry : 번들 대상 목록을 나열한다.
-* output
-** paht : 번들 파일이 생성될 위치를 지정
-** publicPath : 웹 배포위치  html에서 dist/[name].bundle.js로 지정해서 사용
-** filename : 번들 파일 이름, 위 Entry에서 사용한 key값이 name을 대체한다.
+* output.path : 번들 파일이 생성될 위치를 지정
+* output.publicPath : 웹 배포위치  html에서 dist/[name].bundle.js로 지정해서 사용
+* output.filename : 번들 파일 이름, 위 Entry에서 사용한 key값이 name을 대체한다.
+
+위의 경우 client/dist/ 경로에 test.bundle.js와 student.bundle.js 파일이 생성된다.
