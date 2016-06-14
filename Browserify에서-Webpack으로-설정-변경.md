@@ -48,3 +48,41 @@ module.exports = {
 * output.filename : 번들 파일 이름, 위 Entry에서 사용한 key값이 name을 대체한다.
 
 위의 경우 client/dist/ 경로에 test.bundle.js와 student.bundle.js 파일이 생성된다.
+
+### loader 설치하기
+es2015와 jsx을 지원하는 babel loader을 설치한다.
+
+```
+$ npm install babel-loader --save-dev
+```
+
+### 편집파일 빌드하기, 자동
+js파일을 편집하여 저장하면 자동으로 bundle 파일이 생성되도록 webpack을 실행한다.
+
+```
+$ webpack --watch
+````
+
+### webpack-dev-server
+개발의 편의를 위해 webpack을 개발서버를 가지고 있으며, 파일을 편집할 때 마다 자동으로 화면을 갱신시켜주는 기능을 제공한다.
+
+우선 webpack-dev-server을 설치한다.
+```
+$ npm install webpack-dev-server -g
+$ npm install webpack-dev-server --save-dev
+```
+
+다음 명령어로 webpack-dev-server를 실행한다.
+```
+$ webpack-dev-server --progress --colors --port 8090
+```
+
+위 명령어는 8090으로 web server를 구동시킨다.
+
+mPlayGround는 현재 client가 content-root이기 때문에 이를 지정해야 한다.
+
+```
+webpack-dev-server --content-base client/ --progress --colors --port 8090
+```
+
+
