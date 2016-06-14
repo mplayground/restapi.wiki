@@ -1,5 +1,6 @@
 
 # @Deprecated( Webpack으로 전환 )
+다음 참조[Webpack 설정](https://github.com/mplayground/restapi/wiki/Browserify%EC%97%90%EC%84%9C-Webpack%EC%9C%BC%EB%A1%9C-%EC%84%A4%EC%A0%95-%EB%B3%80%EA%B2%BD)
 
 react 파일을 빌드하면 html파일에서 사용할 js파일을 생성하게 된다. 수정할 때 마다 매번 빌드하면 귀찮다. 수정하는 대표 파일을 모니터링하고, 변경이 일어나면 자동으로 빌드가 되도록 설정을 한다.
 
